@@ -2,6 +2,7 @@ import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import StatsStrip from './components/StatsStrip';
 import Features from './components/Features';
+import TrustSection from './components/TrustSection';
 
 function App() {
   return (
@@ -10,6 +11,7 @@ function App() {
       <Hero />
       <StatsStrip />
       <Features />
+      <TrustSection />
     </>
   );
 }
